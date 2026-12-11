@@ -2,8 +2,9 @@ import { Builder, By, until } from 'selenium-webdriver';
 import { UserDto } from './dto/user-dto.js';
 
 
-describe('Login com Selenium usando async/await', function () {
-  this.timeout(30000);
+describe('Login com Selenium usando promise chain', function () {
+
+  this.timeout(10000);
 
   let driver;
 

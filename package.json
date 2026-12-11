@@ -5,13 +5,13 @@
   "description": "Projeto simples para demonstrar Selenium com Mocha usando promise chains e async/await.",
   "main": "index.js",
   "scripts": {
-    "test": "mocha \"test/**/*.spec.js\"",
-    "promise": "mocha \"test/login.promise.spec.js\"",
-    "async": "mocha \"test/login.async.spec.js\"",
-    "test:debug": "node --inspect-brk ./node_modules/mocha/bin/mocha.js \"test/**/*.spec.js\"",
-    "promise:debug": "node --inspect-brk ./node_modules/mocha/bin/mocha.js \"test/login.promise.spec.js\"",
-    "async:debug": "node --inspect-brk ./node_modules/mocha/bin/mocha.js \"test/login.async.spec.js\""
-  },
+  "test": "mocha --timeout 10000 \"test/**/*.spec.js\"",
+  "promise": "mocha --timeout 10000 \"test/login.promise.spec.js\"",
+  "async": "mocha --timeout 10000 \"test/login.async.spec.js\"",
+  "test:debug": "node --inspect-brk ./node_modules/mocha/bin/mocha.js --timeout 10000 \"test/**/*.spec.js\"",
+  "promise:debug": "node --inspect-brk ./node_modules/mocha/bin/mocha.js --timeout 10000 \"test/login.promise.spec.js\"",
+  "async:debug": "node --inspect-brk ./node_modules/mocha/bin/mocha.js --timeout 10000 \"test/login.async.spec.js\""
+},
   "keywords": [
     "selenium",
     "mocha",
